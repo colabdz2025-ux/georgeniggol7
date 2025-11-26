@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Арентус - Аренда без забот</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color: var(--black);">
+    <section class="arentus">
+    <section class="home">
+        <div class="home_video">
+            <video src="gif/bob-stroitel.mp4" autoplay muted loop></video>
+            <img src="img/bobstroitel.png" alt="bob-stroitel">
+        </div>
+        <div class="home_content">
+            <h1> Арентус</h1>
+            <p>Приложение, которое превращает ваш подъезд в арсенал полезных вещей. Бери, давай, помогай — всё просто и безопасно.</p>
+            <a href="https://www.figma.com/design/O8ysdc360ONkw931miTAau/%D0%92%D0%B0%D0%B9%D1%80%D1%84%D1%80%D0%B5%D0%B9%D0%BC%D1%8B-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-2025-%D0%92%D0%9A%D0%A0?node-id=51-2&t=3BQrGH2owuH3poqL-1" class="download-btn">Скачать приложение</a>
+        </div>
+    </section>
+    <section class="total">
+        <h1 class="anim-up">Что Вас ждет</h1>
+        <div class="totalpic anim-up">
+            <div class="totalsolo">
+                <img src="img/total1.png" class="totalpicture" alt="catalog">
+            </div>
+            <div class="totaltext">
+                <h1>Удобный каталог</h1>
+                <p> Только вещи из вашего дома или подъезда. Никаких 
+курьеров, всё рядом.</p>
+            </div>
+        </div>
+        <div class="totalpic anim-up">
+            <div class="totalsolo">
+                <img src="img/total2.png" class="totalpicture" alt="calendar">
+            </div>
+            <div class="totaltext">
+                <h1>Календарь аренды</h1>
+                <p>Гибкая аренда на нужное время. Всё под контролем — от минут до дней.</p>
+            </div>
+        </div>
+        <div class="totalpic anim-up">
+            <div class="totalsolo">
+                <img src="img/total3.png" class="totalpicture" alt="chat">
+            </div>
+            <div class="totaltext">
+                <h1>Живой чат</h1>
+                <p>Задавайте вопросы, уточняйте детали, договаривайтесь об удобном времени — всё в одном чате.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h1 class="spec anim-up">О нас</h1>
+        <div class="aboutfull">
+            <div class="aboutpic">
+                <div class="aboutpicture anim-right" >
+                    <img src="img/about1.png" alt="comfort">
+                </div>
+                <div class="abouttext anim-right">
+                    <h1> Аренда без забот</h1>
+                    <p>Легкость в использовании и интуитивно понятный 
+    интерфейс делают процесс аренды и обмена быстрым 
+    и приятным. Получите доступ к нужным вещам 
+    за несколько кликов!</p>
+                </div>
+                <div class="aboutpicture anim-right" >
+                    <img src="img/about3.png" alt="arenda sosedov">
+                </div>
+                <div class="abouttext anim-right">
+                    <h1>  Удобный обмен</h1>
+                    <p>Приложение также предоставляет возможность 
+безопасного обмена, а также оставлять отзывы. Это 
+помогает поддерживать доверие и честность 
+среди участников.</p>
+                </div>
+            </div>
+            <div class="aboutpicr">
+                <div class="abouttextr anim-left">
+                    <h1>Комфорт и удобство</h1>
+                    <p>С помощью нашего приложения можно легко и удобно 
+обмениваться инструментами и бытовыми вещами 
+с соседями. Система проверок и рейтингов помогает 
+убедиться в надежности участников.</p>
+                </div>
+                <div class="aboutpicture anim-left" >
+                    <img src="img/about2.png" alt="arenda">
+                </div>
+                <div class="abouttextr anim-left">
+                    <h1>  Соседская аренда</h1>
+                    <p> Наши пользователи могут искать вещи по категориям 
+и фильтрам, чтобы быстро находить нужные предметы. 
+Будь то инструмент для ремонта или бытовая техника, 
+все будет под рукой.</p>
+                </div>
+                <div class="aboutpicture anim-left" >
+                    <img src="img/about4.png" alt="obmen">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added feedback form section -->
+    <section class="feedback-section">
+        <div class="feedback-container">
+            <h1 class="anim-up">Обратная связь</h1>
+            <p class="anim-up">Расскажите нам вашу идею, вопрос или мнение</p>
+            <form id="feedbackForm" class="feedback-form anim-up">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Ваше имя" 
+                        required
+                        class="form-input"
+                    >
+                </div>
+                <div class="form-group">
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="Ваш email" 
+                        required
+                        class="form-input"
+                    >
+                </div>
+                <div class="form-group">
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="Ваш телефон" 
+                        class="form-input"
+                    >
+                </div>
+                <div class="form-group">
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        placeholder="Ваше сообщение" 
+                        required
+                        class="form-textarea"
+                        rows="5"
+                    ></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить в Telegram</button>
+                <p id="feedbackMessage" class="feedback-message"></p>
+            </form>
+        </div>
+    </section>
+
+    <section class="scrollfull">
+        <h1 class="anim-up">Отзывы</h1>
+        <div class="testimonials">
+            <div class="scroller">
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Использовал приложение, чтобы взять в аренду перфоратор на один день. Нашёл за пару минут, договорился с соседом — сэкономил деньги и время. Отличный сервис для бытовых приборов!"
+                        </p>
+                        <p class="cardtext">Константин, 21 год</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Очень понравилась идея делиться вещами с соседями. Одолжила пароочиститель на выходные — чисто, удобно и не пришлось тратиться на покупку. Всё прошло быстро, теперь всегда сначала ищу здесь."
+                        </p>
+                        <p class="cardtext">Ольга, 26 лет</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Часто переезжаю, поэтому не люблю захламлять квартиру лишними вещами. Через 'Арентус' беру нужное только тогда, когда это действительно нужно. Очень удобно, особенно для городской жизни."
+                        </p>
+                        <p class="cardtext">Анфиса, 20 лет</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Девочки, это лучший сервис! Одолжила у соседки пылесос — теперь вся квартира сияет! 
+    Теперь всем рекомендую, потому что это просто сказка! Больше не нужно тратить деньги 
+    на дорогую технику, если можно взять её у соседей. Сервис простой, удобный, 
+    и главное — безопасный. Спасибо создателям за такую возможность!"
+                        </p>
+                        <p class="cardtext">Екатерина, 29 лет</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Одолжил у соседа дрель. К ремонту так и не приступил, но собираюсь. Спасибо соседу за дрель."
+                        </p>
+                        <p class="cardtext">Михаил, 33 года</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                        "Мужики, выручил сосед с дрелью — повесил полки за вечер! Теперь жена довольна, а я герой! Сервис просто бомба, теперь всем советую!"
+                        </p>
+                        <p class="cardtext">Максим, 34 года</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Одолжил у соседа стремянку - упал с нее, минусов у сервиса нет"
+                        </p>
+                        <p class="cardtext">Олег, 40 лет</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                        "Девчонки, это волшебство! Взяла у девочки с 3 этажа комбайн — наготовила пирогов на неделю! Теперь вся семья счастлива, а я отдыхаю. Сервис — сказка!"
+                        </p>
+                        <p class="cardtext">Ольга, 29 лет</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="card">
+                        <p>
+                            "Братишки, выручили с палаткой для похода! Весь кемпинг завидовал нашему уюту. Теперь только через этот сервис — удобно, быстро и без нервов!"
+                        </p>
+                        <p class="cardtext">Артём, 27 лет</p>
+                    </div>
+                </div>
+            </div>
+            <span class="btn prev">&lt;</span>
+            <span class="btn next">&gt;</span>
+        </div>
+    </section>
+    <section class="down">
+        <h1 class="anim-right">Открой для себя</h1>
+        <h2 class="anim-left">Арентус</h2>
+        <div class="downthree anim-up">
+            <p>Бери</p>
+            <p>Делись</p>
+            <p>Экономь</p>
+        </div>
+        <a href="https://www.figma.com/design/O8ysdc360ONkw931miTAau/%D0%92%D0%B0%D0%B9%D1%80%D1%84%D1%80%D0%B5%D0%B9%D0%BC%D1%8B-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-2025-%D0%92%D0%9A%D0%A0?node-id=51-2&t=3BQrGH2owuH3poqL-1" class="download-btn2">Скачать приложение</a>
+
+    </section>
+    <section class="help">
+        <div class="line"></div>
+        <h1 class="anim-up"> Нужна помощь?</h1>
+        <p class="anim-up">Команда Арентус всегда на связи. Спрашивай — ответим быстро.</p>
+        <div class="helpsides anim-up">
+            <div class="helpitem">
+                <h1>Телефон</h1>
+                <a href="tel:+79999999999"><p>+ 7-999-999-99-99</p></a>
+            </div>
+            <div class="helpitem">
+                <h1>Почта</h1>
+                <a href="mailto:arentusqt@gmail.com"><p>arentusqt@gmail.com</p></a>
+            </div>
+            <div class="helpitem">
+                <h1>Телеграм</h1>
+                <a href="https://t.me/arentustg"><p>@arentustg</p></a>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script> 
+    </section>
+    <footer>
+        <div class="copyright">
+            <div class="copyrighttext">
+                <a href=""><p>Политика конфиденциальности </p></a>
+                <a href=""><p>© 2025 Арентус</p></a>
+                <a href=""><p>Пользовательское соглашение</p></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

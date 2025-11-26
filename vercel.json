@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "public": true,
+  "buildCommand": "echo 'Static site with serverless functions'",
+  "outputDirectory": ".",
+  "env": {
+    "TELEGRAM_BOT_TOKEN": "8253337847:AAEGbSywNWw7YGoqXHFwoym65GXcp2JtcdY",
+    "TELEGRAM_CHAT_ID": "-4885723037"
+  },
+  "routes": [
+    {
+      "src": "/api/feedback",
+      "dest": "/api/feedback.js",
+      "methods": ["POST"]
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
